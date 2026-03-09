@@ -1,0 +1,288 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "ABOUT": "About Us",
+    "SERVICES": "Services",
+    "DESIGNS": "Our Web Designs",
+    "CONTACT": "Contact",
+    "THEME": "Theme",
+    "CALL_NOW": "Call Now",
+    "LANGUAGE": "Language"
+  },
+  "HOME": {
+    "HERO": {
+      "BADGE": "AMSTERDAM — WORLDWIDE",
+      "TITLE_1": "Connect your",
+      "TITLE_2": "business with",
+      "TITLE_HIGHLIGHT": "global talent",
+      "DESCRIPTION": "DuoLeadPro B.V. is your strategic partner for international lead generation, staffing and digital solutions. We build bridges between talent and opportunities, worldwide.",
+      "CTA_PROPOSAL": "Request a Proposal →",
+      "CTA_SERVICES": "Our Services",
+      "FOUNDERS_LABEL": "Founders",
+      "FOUNDERS_NAMES": "Abood Mobarak & Léon Rossingh"
+    },
+    "TESTIMONIALS": {
+      "BADGE": "GOOGLE REVIEWS",
+      "TITLE_1": "What our",
+      "TITLE_HIGHLIGHT": "clients say",
+      "SUBTITLE": "What Our Customers Say",
+      "BOX_TITLE": "Google Reviews",
+      "REVIEW_BUTTON": "Review us on Google"
+    },
+    "STYLES": {
+      "BADGE": "WEBSITE STYLES",
+      "TITLE_1": "Choose your",
+      "TITLE_HIGHLIGHT": "favorite style",
+      "DESCRIPTION": "Explore our prototype websites for different industries. Each design is fully customizable to your brand and needs.",
+      "CARDS": {
+        "VIEW": "View prototype",
+        "PLUMBING": {
+          "ALT": "Plumbing Website",
+          "TITLE": "Example — Plumbing Company",
+          "DESC": "Dark theme with orange accents, WhatsApp integration and Google Maps."
+        },
+        "ELECTRIC": {
+          "ALT": "Electric Website",
+          "TITLE": "Example — Electric Company",
+          "DESC": "Elegant design with golden accents and six specializations."
+        },
+        "PAINTING": {
+          "ALT": "Painting Website",
+          "TITLE": "Example — Painting Company",
+          "DESC": "Warm design in cream and gold tones with before-and-after gallery."
+        },
+        "HANDYMAN": {
+          "ALT": "Construction Website",
+          "TITLE": "Example — Construction Company",
+          "DESC": "Bold industrial design with project portfolio showcase."
+        }
+      }
+    },
+    "PROCESS": {
+      "BADGE": "OUR PROCESS",
+      "TITLE_1": "The DuoLeadPro",
+      "TITLE_HIGHLIGHT": "Integration Process",
+      "STEPS": {
+        "S1": {
+          "TITLE": "Global Sourcing & Vetting",
+          "DESC": "We search international talent pools and conduct thorough screenings to find the perfect match."
+        },
+        "S2": {
+          "TITLE": "Seamless Integration & Onboarding",
+          "DESC": "A smooth onboarding process that seamlessly integrates talent into your team and company culture."
+        },
+        "S3": {
+          "TITLE": "Performance Monitoring & Support",
+          "DESC": "Continuous monitoring, feedback and support to ensure maximum performance."
+        }
+      }
+    },
+    "CASE_STUDIES": {
+      "BADGE": "CASE STUDIES",
+      "TITLE_1": "Proven",
+      "TITLE_HIGHLIGHT": "results",
+      "CARDS": {
+        "C1": {
+          "CATEGORY": "STAFFING",
+          "TITLE": "Global IT Staffing",
+          "HIGHLIGHT": "20+ IT professionals placed",
+          "DESC": "We have placed more than 20 qualified IT professionals at companies around the world — from front-end developers in Europe to full-stack engineers in the Middle East."
+        },
+        "C2": {
+          "CATEGORY": "WEB DEVELOPMENT",
+          "TITLE": "Websites for Service Companies",
+          "HIGHLIGHT": "Conversion-focused websites",
+          "DESC": "We build professional websites for service companies like plumbers, painters and gardeners with WhatsApp integration and Google Reviews."
+        },
+        "C3": {
+          "CATEGORY": "MARKETING",
+          "TITLE": "Google Ads Campaigns",
+          "HIGHLIGHT": "More customers through online ads",
+          "DESC": "We help service companies set up Google Ads campaigns so they are immediately visible when customers search for their services."
+        }
+      }
+    },
+    "NETWORK": {
+      "BADGE": "REACH",
+      "TITLE_1": "Worldwide",
+      "TITLE_HIGHLIGHT": "client network",
+      "DESC": "From Amsterdam, we serve clients and place talent all over the world."
+    },
+    "FAQ": {
+      "BADGE": "FAQ",
+      "TITLE_1": "Frequently asked",
+      "TITLE_HIGHLIGHT": "questions",
+      "Q1": {
+        "Q": "In which countries can DuoLeadPro place talent?",
+        "A": "We place IT professionals and specialists worldwide, with strong networks across Europe, the Middle East, North America and Asia."
+      },
+      "Q2": {
+        "Q": "How quickly can a placement be realized?",
+        "A": "Depending on complexity, we can present qualified candidates within 2 to 6 weeks. For urgent positions we offer an accelerated process."
+      },
+      "Q3": {
+        "Q": "What guarantee do you offer on placements?",
+        "A": "We provide a replacement guarantee if the placed candidate does not meet expectations within the agreed trial period."
+      },
+      "Q4": {
+        "Q": "Can you also handle websites and marketing?",
+        "A": "Yes. We design professional websites and run targeted marketing campaigns such as Google Ads to help service companies grow."
+      },
+      "Q5": {
+        "Q": "What are the costs for your services?",
+        "A": "Costs depend on the service and project scope. We provide transparent pricing tailored to your hiring or digital growth needs."
+      }
+    }
+  },
+  "ABOUT": {
+    "HEADER": {
+      "BADGE": "ABOUT US",
+      "TITLE_1": "Two visions, one mission:",
+      "TITLE_HIGHLIGHT": "global growth",
+      "DESCRIPTION": "DuoLeadPro B.V. was born from the belief that the best results come when international talent seamlessly connects with ambitious organizations. From Amsterdam, we operate as a bridge between continents, cultures and competencies."
+    },
+    "FOUNDERS": {
+      "LINKEDIN": "LinkedIn",
+      "LEON": {
+        "ROLE": "Founder",
+        "DESCRIPTION": "With a sharp eye for talent and international markets, Léon leads the operational strategy of DuoLeadPro. His vision: every organization deserves access to the best global talent."
+      },
+      "ABOOD": {
+        "ROLE": "Co-Founder",
+        "DESCRIPTION": "Abood combines technological expertise with deep knowledge of digital marketing. He is the driving force behind the innovative solutions that set DuoLeadPro apart."
+      }
+    }
+  },
+  "DESIGNS": {
+    "HEADER": {
+      "BADGE": "OUR WORK",
+      "TITLE_1": "Prototypes built",
+      "TITLE_HIGHLIGHT": "by us",
+      "DESCRIPTION": "Discover our versatile design styles. All of our websites feature built-in WhatsApp integration, professional contact forms, and live maps to ensure a complete and engaging user experience."
+    },
+    "NOTE": {
+      "TITLE": "A Note on Personalization:",
+      "DESCRIPTION": "The more photos we receive from you, the more personalized and unique we can make your website. Please note that the examples shown below utilize AI-generated imagery for demonstration purposes. For our clients, these visuals are naturally replaced with authentic, high-quality photos of you, your team, your business, and your completed projects to create a truly trusted and personal digital presence."
+    },
+    "PROTOTYPES": {
+      "PLUMBING": {
+        "TITLE": "Example — Plumbing Company",
+        "DESC": "A complete website for a plumbing company in Amsterdam. The website features a professional dark theme with orange accents, WhatsApp integration, a clear services page, Google Maps integration for the service area, a project portfolio with slideshow and a contact form. Fully responsive and optimized for mobile use."
+      },
+      "ELECTRIC": {
+        "TITLE": "Example — Electric Company",
+        "DESC": "A professional website for an electrical company. The website features an elegant dark design with golden accents, a family story section, extensive services page with six specializations, a step-by-step process, project gallery, FAQ section and contact form. Fully responsive with mobile optimization."
+      },
+      "PAINTING": {
+        "TITLE": "Example — Painting Company",
+        "DESC": "An elegant website for a painting company with a warm, refined design in cream and gold tones. The website features a hero section with mobile preview, six specialized services, a before-and-after gallery, service area with city overview, company story with experience counter, FAQ section and contact form with quote request. Fully responsive with mobile optimization."
+      },
+      "HANDYMAN": {
+        "TITLE": "Example — Handyman Company",
+        "DESC": "A powerful website for an all-round handyman company with a modern dark design and orange accents. The website features a hero section with mobile preview, six services including assembly, renovation and painting, a project gallery, company story with statistics, service area overview, FAQ section and contact form. Fully responsive with mobile optimization."
+      },
+      "ROOFING": {
+        "TITLE": "Example — Roofing Company",
+        "DESC": "A professional website for a roofing company with a sleek design in dark tones and orange accents. The website features a hero section with mobile preview, specialized services like bitumen roofing, roof tiles and roof insulation, a step-by-step process, project portfolio, FAQ section and contact form with quote request. Fully responsive with mobile optimization."
+      }
+    }
+  },
+  "CONTACT": {
+    "HEADER": {
+      "BADGE": "CONTACT",
+      "TITLE_1": "Request a",
+      "TITLE_HIGHLIGHT": "proposal",
+      "DESCRIPTION": "Have a question or want more information about our services? Feel free to contact us. You can also upload a file as an attachment."
+    },
+    "INFO": {
+      "ADDRESS": "Prins Hendrikkade 21e, 1012 TL Amsterdam, Netherlands"
+    },
+    "FORM": {
+      "NAME": "Your Name",
+      "EMAIL": "Your Email",
+      "PHONE": "Your Phone",
+      "COMPANY": "Company",
+      "MESSAGE": "Tell us about your question or project...",
+      "UPLOAD": "Upload a file (optional)",
+      "SEND": "Send",
+      "SERVICE": {
+        "PLACEHOLDER": "Select a service",
+        "WEB_DEV": "Website Development",
+        "LEAD_GEN": "Lead Generation",
+        "IT_STAFFING": "IT Staffing",
+        "CONSULTING": "Consulting"
+      }
+    }
+  },
+  "NOT_FOUND": {
+    "TITLE": "Page not found",
+    "DESCRIPTION": "Sorry, the page you are looking for does not exist or has been moved. Please check the URL or return to the homepage.",
+    "BACK_HOME": "Back to Home",
+    "CONTACT": "Contact Us"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© 2026 DuoLeadPro B.V. — Amsterdam. All rights reserved."
+  },
+  "SERVICES": {
+    "HEADER": {
+      "LABEL": "Services",
+      "TITLE_1": "High-performance",
+      "TITLE_HIGHLIGHT": "solutions"
+    },
+    "CARD": {
+      "MORE_INFO": "More info",
+      "SHOW_LESS": "Show less"
+    },
+    "LIST": {
+      "IT_STAFFING": {
+        "TITLE": "Global IT & Sales Staffing",
+        "DESC": "We find, screen and place top IT and sales talent for your organization worldwide.",
+        "DETAILS": {
+          "SCREENING": "Candidate screening",
+          "SOURCING": "International talent sourcing",
+          "PLACEMENTS": "Remote and onsite placements"
+        }
+      },
+      "WEB_DEV": {
+        "TITLE": "Conversion-Boosting Website Development",
+        "DESC": "High-performance websites for service companies that convert visitors into customers.",
+        "DETAILS": {
+          "WHATSAPP": "WhatsApp integration",
+          "FORMS": "Lead contact forms",
+          "REVIEWS": "Google Reviews integration",
+          "RESPONSIVE": "Responsive design",
+          "SEO": "SEO optimized"
+        }
+      },
+      "IT_CONSULTING": {
+        "TITLE": "IT Consulting & Scalable Solutions",
+        "DESC": "Strategic advice and implementation of scalable technology solutions.",
+        "DETAILS": {
+          "CLOUD": "Cloud infrastructure",
+          "ARCH": "Architecture consulting",
+          "AUTOMATION": "Automation workflows"
+        }
+      },
+      "MARKETING": {
+        "TITLE": "Targeted Lead Generation & Marketing",
+        "DESC": "We help service companies get more customers through Google Ads and smart marketing.",
+        "DETAILS": {
+          "GADS": "Google Ads campaigns",
+          "META": "Meta Ads campaigns",
+          "FUNNELS": "Lead funnels",
+          "CRO": "Conversion optimization"
+        }
+      }
+    }
+  },
+  "TESTIMONIALS": {
+    "READ_MORE": "Read more"
+  },
+  "LANG": {
+    "EN": "English",
+    "NL": "Dutch",
+    "DE": "German",
+    "AR": "Arabic"
+  }
+}
+

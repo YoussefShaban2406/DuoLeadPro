@@ -1,0 +1,85 @@
+<div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl p-6 h-full flex flex-col">
+
+    <div class="flex items-center gap-3 mb-3">
+
+        <div class="w-10 h-10 rounded-full text-white flex items-center justify-center font-semibold"
+            [ngClass]="avatarColor">
+            {{ avatar }}
+        </div>
+
+        <div>
+            <p class="font-semibold text-[var(--color-text-primary)]">
+                {{ name }}
+            </p>
+
+            <p class="text-xs text-[var(--color-text-secondary)]">
+                {{ date }}
+            </p>
+        </div>
+
+    </div>
+
+    <div class="text-yellow-400 mb-3">
+        <span *ngFor="let star of [].constructor(rating)">★</span>
+    </div>
+
+    <p class="text-[var(--color-text-secondary)] text-sm">
+        {{ description }}
+    </p>
+
+    <a class="text-[var(--color-accent)] text-sm mt-2 inline-block cursor-pointer" [attr.data-modal-target]="modalId"
+        [attr.data-modal-toggle]="modalId">
+        {{ 'TESTIMONIALS.READ_MORE' | translate }}
+    </a>
+
+</div>
+
+
+<!-- Modal -->
+<div [id]="modalId" tabindex="-1"
+    class="hidden fixed top-0 left-0 right-0 z-50 flex items-center justify-center w-full h-full bg-black/40 backdrop-blur-sm">
+
+    <div class="relative w-full max-w-lg p-4">
+
+        <div class="bg-[var(--color-bg-main)] rounded-2xl shadow-lg p-8">
+
+            <button type="button"
+                class="absolute top-6 right-6 text-[var(--color-text-secondary)] hover:text-[var(--color-accent)]"
+                [attr.data-modal-hide]="modalId">
+
+                <i class="fa-solid fa-xmark text-lg"></i>
+
+            </button>
+
+            <div class="flex items-center gap-3 mb-4">
+
+                <div class="w-12 h-12 rounded-full text-white flex items-center justify-center font-semibold"
+                    [ngClass]="avatarColor">
+                    {{ avatar }}
+                </div>
+
+                <div>
+                    <p class="font-semibold text-[var(--color-text-primary)]">
+                        {{ name }}
+                    </p>
+
+                    <p class="text-xs text-[var(--color-text-secondary)]">
+                        {{ date }}
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="text-yellow-400 mb-4">
+                <span *ngFor="let star of [].constructor(rating)">★</span>
+            </div>
+
+            <p class="text-[var(--color-text-secondary)] leading-relaxed">
+                {{ fullReview }}
+            </p>
+
+        </div>
+
+    </div>
+
+</div>

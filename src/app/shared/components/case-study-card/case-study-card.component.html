@@ -1,0 +1,27 @@
+<div
+    class="bg-[var(--color-bg-main)] border border-[var(--color-accent)] rounded-2xl p-8 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300 h-full flex flex-col">
+
+    <div
+        class="w-12 h-12 flex items-center justify-center rounded-lg bg-[var(--color-bg-section)] text-[var(--color-accent)] mb-6">
+
+        <i [class]="icon + ' text-lg'"></i>
+
+    </div>
+
+    <span class="text-xs font-semibold tracking-widest text-[var(--color-accent)]">
+        {{ categoryKey | translate }}
+    </span>
+
+    <h3 class="mt-2 text-lg font-semibold text-[var(--color-text-primary)]">
+        {{ titleKey | translate }}
+    </h3>
+
+    <p class="text-[var(--color-accent)] font-semibold mt-2">
+        {{ highlightKey | translate }}
+    </p>
+
+    <p class="mt-4 text-sm text-[var(--color-text-secondary)]">
+        {{ descriptionKey | translate }}
+    </p>
+
+</div>

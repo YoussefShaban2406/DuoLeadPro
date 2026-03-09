@@ -1,0 +1,288 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "ABOUT": "Over ons",
+    "SERVICES": "Diensten",
+    "DESIGNS": "Onze webdesigns",
+    "CONTACT": "Contact",
+    "THEME": "Thema",
+    "CALL_NOW": "Bel nu",
+    "LANGUAGE": "Taal"
+  },
+  "HOME": {
+    "HERO": {
+      "BADGE": "AMSTERDAM — WERELDWIJD",
+      "TITLE_1": "Verbind jouw",
+      "TITLE_2": "bedrijf met",
+      "TITLE_HIGHLIGHT": "wereldwijd talent",
+      "DESCRIPTION": "DuoLeadPro B.V. is jouw strategische partner voor internationale leadgeneratie, staffing en digitale oplossingen. Wij bouwen bruggen tussen talent en kansen, wereldwijd.",
+      "CTA_PROPOSAL": "Vraag een voorstel aan →",
+      "CTA_SERVICES": "Onze diensten",
+      "FOUNDERS_LABEL": "Oprichters",
+      "FOUNDERS_NAMES": "Abood Mobarak & Léon Rossingh"
+    },
+    "TESTIMONIALS": {
+      "BADGE": "GOOGLE REVIEWS",
+      "TITLE_1": "Wat onze",
+      "TITLE_HIGHLIGHT": "klanten zeggen",
+      "SUBTITLE": "Wat onze klanten zeggen",
+      "BOX_TITLE": "Google Reviews",
+      "REVIEW_BUTTON": "Laat een Google review achter"
+    },
+    "STYLES": {
+      "BADGE": "WEBSITE STIJLEN",
+      "TITLE_1": "Kies jouw",
+      "TITLE_HIGHLIGHT": "favoriete stijl",
+      "DESCRIPTION": "Bekijk onze prototype websites voor verschillende branches. Elk design is volledig aan te passen aan jouw merk en wensen.",
+      "CARDS": {
+        "VIEW": "Bekijk prototype",
+        "PLUMBING": {
+          "ALT": "Loodgieter website",
+          "TITLE": "Voorbeeld — Loodgietersbedrijf",
+          "DESC": "Donker thema met oranje accenten, WhatsApp integratie en Google Maps."
+        },
+        "ELECTRIC": {
+          "ALT": "Elektricien website",
+          "TITLE": "Voorbeeld — Elektricien",
+          "DESC": "Elegant design met gouden accenten en zes specialisaties."
+        },
+        "PAINTING": {
+          "ALT": "Schilder website",
+          "TITLE": "Voorbeeld — Schildersbedrijf",
+          "DESC": "Warm design in crème- en goudtinten met voor-en-na galerij."
+        },
+        "HANDYMAN": {
+          "ALT": "Klusbedrijf website",
+          "TITLE": "Voorbeeld — Klusbedrijf",
+          "DESC": "Stoer industrieel design met projectportfolio."
+        }
+      }
+    },
+    "PROCESS": {
+      "BADGE": "ONS PROCES",
+      "TITLE_1": "Het DuoLeadPro",
+      "TITLE_HIGHLIGHT": "integratieproces",
+      "STEPS": {
+        "S1": {
+          "TITLE": "Wereldwijde sourcing & screening",
+          "DESC": "We zoeken internationale talentpools en screenen grondig om de perfecte match te vinden."
+        },
+        "S2": {
+          "TITLE": "Naadloze integratie & onboarding",
+          "DESC": "Een soepel onboardingproces dat talent naadloos integreert in je team en bedrijfscultuur."
+        },
+        "S3": {
+          "TITLE": "Performance monitoring & support",
+          "DESC": "Continue monitoring, feedback en support voor maximale prestaties."
+        }
+      }
+    },
+    "CASE_STUDIES": {
+      "BADGE": "CASE STUDIES",
+      "TITLE_1": "Bewezen",
+      "TITLE_HIGHLIGHT": "resultaten",
+      "CARDS": {
+        "C1": {
+          "CATEGORY": "STAFFING",
+          "TITLE": "Global IT Staffing",
+          "HIGHLIGHT": "20+ IT professionals geplaatst",
+          "DESC": "We hebben meer dan 20 gekwalificeerde IT-professionals geplaatst bij bedrijven wereldwijd — van front-end developers in Europa tot full-stack engineers in het Midden-Oosten."
+        },
+        "C2": {
+          "CATEGORY": "WEB DEVELOPMENT",
+          "TITLE": "Websites voor servicebedrijven",
+          "HIGHLIGHT": "Websites gericht op conversie",
+          "DESC": "We bouwen professionele websites voor servicebedrijven zoals loodgieters, schilders en hoveniers met WhatsApp integratie en Google Reviews."
+        },
+        "C3": {
+          "CATEGORY": "MARKETING",
+          "TITLE": "Google Ads campagnes",
+          "HIGHLIGHT": "Meer klanten via online advertenties",
+          "DESC": "We helpen servicebedrijven met het opzetten van Google Ads campagnes zodat ze direct zichtbaar zijn wanneer klanten naar hun diensten zoeken."
+        }
+      }
+    },
+    "NETWORK": {
+      "BADGE": "BEREIK",
+      "TITLE_1": "Wereldwijd",
+      "TITLE_HIGHLIGHT": "klantennetwerk",
+      "DESC": "Vanuit Amsterdam bedienen we klanten en plaatsen we talent over de hele wereld."
+    },
+    "FAQ": {
+      "BADGE": "FAQ",
+      "TITLE_1": "Veelgestelde",
+      "TITLE_HIGHLIGHT": "vragen",
+      "Q1": {
+        "Q": "In welke landen kan DuoLeadPro talent plaatsen?",
+        "A": "We plaatsen IT-professionals en specialisten wereldwijd, met sterke netwerken in Europa, het Midden-Oosten, Noord-Amerika en Azië."
+      },
+      "Q2": {
+        "Q": "Hoe snel kan een plaatsing worden gerealiseerd?",
+        "A": "Afhankelijk van de complexiteit kunnen we binnen 2 tot 6 weken gekwalificeerde kandidaten voorstellen. Voor urgente posities bieden we een versneld traject."
+      },
+      "Q3": {
+        "Q": "Welke garantie bieden jullie op plaatsingen?",
+        "A": "We bieden een vervangingsgarantie als de geplaatste kandidaat binnen de afgesproken proefperiode niet voldoet."
+      },
+      "Q4": {
+        "Q": "Kunnen jullie ook websites en marketing verzorgen?",
+        "A": "Ja. We ontwerpen professionele websites en voeren gerichte marketingcampagnes uit zoals Google Ads om servicebedrijven te laten groeien."
+      },
+      "Q5": {
+        "Q": "Wat zijn de kosten voor jullie diensten?",
+        "A": "Kosten hangen af van de dienst en de projectomvang. We leveren transparante pricing, afgestemd op jouw hiring- of digitale groeibehoeften."
+      }
+    }
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© 2026 DuoLeadPro B.V. — Amsterdam. Alle rechten voorbehouden."
+  },
+  "SERVICES": {
+    "HEADER": {
+      "LABEL": "Diensten",
+      "TITLE_1": "Hoogwaardige",
+      "TITLE_HIGHLIGHT": "oplossingen"
+    },
+    "CARD": {
+      "MORE_INFO": "Meer info",
+      "SHOW_LESS": "Minder tonen"
+    },
+    "LIST": {
+      "IT_STAFFING": {
+        "TITLE": "Wereldwijde IT & Sales staffing",
+        "DESC": "Wij vinden, screenen en plaatsen top IT- en sales-talent voor jouw organisatie wereldwijd.",
+        "DETAILS": {
+          "SCREENING": "Kandidaat screening",
+          "SOURCING": "Internationale talent sourcing",
+          "PLACEMENTS": "Remote en onsite plaatsingen"
+        }
+      },
+      "WEB_DEV": {
+        "TITLE": "Website development die converteert",
+        "DESC": "High-performance websites voor servicebedrijven die bezoekers omzetten in klanten.",
+        "DETAILS": {
+          "WHATSAPP": "WhatsApp integratie",
+          "FORMS": "Lead contactformulieren",
+          "REVIEWS": "Google Reviews integratie",
+          "RESPONSIVE": "Responsive design",
+          "SEO": "SEO geoptimaliseerd"
+        }
+      },
+      "IT_CONSULTING": {
+        "TITLE": "IT consulting & schaalbare oplossingen",
+        "DESC": "Strategisch advies en implementatie van schaalbare technologie-oplossingen.",
+        "DETAILS": {
+          "CLOUD": "Cloud infrastructuur",
+          "ARCH": "Architectuur consulting",
+          "AUTOMATION": "Automatiseringsworkflows"
+        }
+      },
+      "MARKETING": {
+        "TITLE": "Gerichte leadgeneratie & marketing",
+        "DESC": "We helpen servicebedrijven meer klanten te krijgen via Google Ads en slimme marketing.",
+        "DETAILS": {
+          "GADS": "Google Ads campagnes",
+          "META": "Meta Ads campagnes",
+          "FUNNELS": "Lead funnels",
+          "CRO": "Conversie optimalisatie"
+        }
+      }
+    }
+  },
+  "TESTIMONIALS": {
+    "READ_MORE": "Lees meer"
+  },
+  "ABOUT": {
+    "HEADER": {
+      "BADGE": "OVER ONS",
+      "TITLE_1": "Twee visies, één missie:",
+      "TITLE_HIGHLIGHT": "wereldwijde groei",
+      "DESCRIPTION": "DuoLeadPro B.V. is ontstaan vanuit de overtuiging dat de beste resultaten ontstaan wanneer internationaal talent naadloos samenkomt met ambitieuze organisaties. Vanuit Amsterdam vormen we een brug tussen continenten, culturen en competenties."
+    },
+    "FOUNDERS": {
+      "LINKEDIN": "LinkedIn",
+      "LEON": {
+        "ROLE": "Founder",
+        "DESCRIPTION": "Met een scherp oog voor talent en internationale markten leidt Léon de operationele strategie van DuoLeadPro. Zijn visie: elke organisatie verdient toegang tot het beste wereldwijde talent."
+      },
+      "ABOOD": {
+        "ROLE": "Co-Founder",
+        "DESCRIPTION": "Abood combineert technologische expertise met diepgaande kennis van digitale marketing. Hij is de drijvende kracht achter de innovatieve oplossingen die DuoLeadPro onderscheiden."
+      }
+    }
+  },
+  "DESIGNS": {
+    "HEADER": {
+      "BADGE": "ONS WERK",
+      "TITLE_1": "Prototypes gebouwd",
+      "TITLE_HIGHLIGHT": "door ons",
+      "DESCRIPTION": "Ontdek onze veelzijdige designstijlen. Al onze websites hebben ingebouwde WhatsApp integratie, professionele contactformulieren en live maps voor een complete gebruikerservaring."
+    },
+    "NOTE": {
+      "TITLE": "Let op personalisatie:",
+      "DESCRIPTION": "Hoe meer foto’s we van je ontvangen, hoe persoonlijker en unieker we je website kunnen maken. De voorbeelden hieronder gebruiken AI-gegenereerde beelden ter demo. Voor klanten vervangen we die door echte, hoogwaardige foto’s van jou, je team, je bedrijf en je projecten."
+    },
+    "PROTOTYPES": {
+      "PLUMBING": {
+        "TITLE": "Voorbeeld — Loodgietersbedrijf",
+        "DESC": "Een complete website voor een loodgieter in Amsterdam met donker thema, oranje accenten, WhatsApp integratie, duidelijke dienstenpagina, Google Maps, projectportfolio en contactformulier. Volledig responsive en mobiel geoptimaliseerd."
+      },
+      "ELECTRIC": {
+        "TITLE": "Voorbeeld — Elektricien",
+        "DESC": "Een professionele website voor een elektricien met elegant donker design, gouden accenten, familieverhaal, uitgebreide dienstenpagina met zes specialisaties, stappenplan, projectgalerij, FAQ en contactformulier. Volledig responsive en mobiel geoptimaliseerd."
+      },
+      "PAINTING": {
+        "TITLE": "Voorbeeld — Schildersbedrijf",
+        "DESC": "Een elegante website voor een schilder met warm design in crème- en goudtinten, hero met mobiele preview, zes diensten, voor-en-na galerij, servicegebied, bedrijfsverhaal, FAQ en offerte/contactformulier. Volledig responsive en mobiel geoptimaliseerd."
+      },
+      "HANDYMAN": {
+        "TITLE": "Voorbeeld — Klusbedrijf",
+        "DESC": "Een krachtige website voor een allround klusbedrijf met modern donker design en oranje accenten, hero met mobiele preview, zes services, projectgalerij, bedrijfsverhaal met statistieken, servicegebied, FAQ en contactformulier. Volledig responsive en mobiel geoptimaliseerd."
+      },
+      "ROOFING": {
+        "TITLE": "Voorbeeld — Dakdekkersbedrijf",
+        "DESC": "Een professionele website voor een dakdekker met strak donker design en oranje accenten, hero met mobiele preview, diensten zoals bitumen, dakpannen en isolatie, stappenplan, portfolio, FAQ en offerte/contactformulier. Volledig responsive en mobiel geoptimaliseerd."
+      }
+    }
+  },
+  "CONTACT": {
+    "HEADER": {
+      "BADGE": "CONTACT",
+      "TITLE_1": "Vraag een",
+      "TITLE_HIGHLIGHT": "voorstel aan",
+      "DESCRIPTION": "Heb je een vraag of wil je meer informatie over onze diensten? Neem gerust contact op. Je kunt ook een bestand uploaden als bijlage."
+    },
+    "INFO": {
+      "ADDRESS": "Prins Hendrikkade 21e, 1012 TL Amsterdam, Nederland"
+    },
+    "FORM": {
+      "NAME": "Jouw naam",
+      "EMAIL": "Jouw e-mail",
+      "PHONE": "Jouw telefoon",
+      "COMPANY": "Bedrijf",
+      "MESSAGE": "Vertel ons over je vraag of project...",
+      "UPLOAD": "Upload een bestand (optioneel)",
+      "SEND": "Versturen",
+      "SERVICE": {
+        "PLACEHOLDER": "Kies een dienst",
+        "WEB_DEV": "Website ontwikkeling",
+        "LEAD_GEN": "Leadgeneratie",
+        "IT_STAFFING": "IT staffing",
+        "CONSULTING": "Consulting"
+      }
+    }
+  },
+  "NOT_FOUND": {
+    "TITLE": "Pagina niet gevonden",
+    "DESCRIPTION": "Sorry, de pagina die je zoekt bestaat niet of is verplaatst. Controleer de URL of ga terug naar de homepage.",
+    "BACK_HOME": "Terug naar Home",
+    "CONTACT": "Neem contact op"
+  },
+  "LANG": {
+    "EN": "Engels",
+    "NL": "Nederlands",
+    "DE": "Duits",
+    "AR": "Arabisch"
+  }
+}
+

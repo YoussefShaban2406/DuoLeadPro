@@ -1,0 +1,40 @@
+<section class="py-24 bg-transparent">
+
+    <!-- Heading -->
+    <div class="max-w-4xl mx-auto px-6">
+
+        <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-4">
+            {{ 'ABOUT.HEADER.BADGE' | translate }}
+        </p>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-[var(--color-text-primary)] leading-tight mb-6">
+            {{ 'ABOUT.HEADER.TITLE_1' | translate }}
+            <span class="text-[var(--color-accent)]">
+                {{ 'ABOUT.HEADER.TITLE_HIGHLIGHT' | translate }}
+            </span>
+        </h2>
+
+        <p class="text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-3xl">
+            {{ 'ABOUT.HEADER.DESCRIPTION' | translate }}
+        </p>
+
+    </div>
+
+
+    <!-- Founder Cards -->
+    <div class="max-w-6xl mx-auto px-6 mt-16 grid md:grid-cols-2 gap-10 items-stretch">
+
+        <app-founder-card roleKey="ABOUT.FOUNDERS.LEON.ROLE" name="Léon Rossingh" image="images/founders/leon-rossingh.webp"
+            linkedin="https://www.linkedin.com/in/l%C3%A9on-rossingh-66b83810b/" email="l.rossingh@duoleadpro.com"
+            descriptionKey="ABOUT.FOUNDERS.LEON.DESCRIPTION">
+        </app-founder-card>
+
+
+        <app-founder-card roleKey="ABOUT.FOUNDERS.ABOOD.ROLE" name="Abood Mobarak" image="images/founders/abood-mobarak.webp"
+            linkedin="https://www.linkedin.com/in/abood-mobarak-60a306324/" email="a.mobarak@duoleadpro.com"
+            descriptionKey="ABOUT.FOUNDERS.ABOOD.DESCRIPTION">
+        </app-founder-card>
+
+    </div>
+
+</section>

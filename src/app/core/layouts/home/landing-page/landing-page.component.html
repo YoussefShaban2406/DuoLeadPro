@@ -1,0 +1,713 @@
+<!-- Hero Section -->
+<section class="body-font bg-gradient-to-b from-[var(--color-bg-main)]/90 to-transparent">
+    <div class="container mx-auto flex px-6 py-24 md:flex-row flex-col items-center">
+        <div
+            class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+
+            <span class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-4">
+                {{ 'HOME.HERO.BADGE' | translate }}
+            </span>
+
+            <h1 class="title-font sm:text-5xl text-4xl mb-6 font-bold text-[var(--color-text-primary)] leading-tight">
+                {{ 'HOME.HERO.TITLE_1' | translate }} <br>
+                {{ 'HOME.HERO.TITLE_2' | translate }} <br>
+                <span class="text-[var(--color-accent)]">{{ 'HOME.HERO.TITLE_HIGHLIGHT' | translate }}</span>
+            </h1>
+
+            <p class="mb-8 leading-relaxed text-[var(--color-text-secondary)] max-w-lg">
+                {{ 'HOME.HERO.DESCRIPTION' | translate }}
+            </p>
+
+            <div class="flex justify-center md:justify-start gap-4">
+
+                <button
+                    class="inline-flex items-center text-white bg-[var(--color-accent)] py-3 px-6 rounded-xl text-lg font-medium hover:opacity-90">
+                    {{ 'HOME.HERO.CTA_PROPOSAL' | translate }}
+                </button>
+
+                <button
+                    class="inline-flex text-[var(--color-text-primary)] bg-[var(--color-secondary)] py-3 px-6 rounded-xl text-lg hover:opacity-90">
+                    {{ 'HOME.HERO.CTA_SERVICES' | translate }}
+                </button>
+
+            </div>
+
+        </div>
+        <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 relative">
+
+            <img class="object-cover object-center rounded-2xl shadow-lg w-full max-h-96" alt="Founders"
+                src="images/HeroSectionPhoto.webp" />
+
+            <div
+                class="absolute inset-0 rounded-2xl bg-gradient-to-t from-[var(--color-bg-main)]/80 via-[var(--color-bg-main)]/30 to-transparent">
+            </div>
+
+            <div class="absolute bottom-6 left-6">
+                <p class="text-[var(--color-accent)] text-sm font-semibold">
+                    {{ 'HOME.HERO.FOUNDERS_LABEL' | translate }}
+                </p>
+                <p class="text-[var(--color-text-primary)] text-lg font-medium">
+                    {{ 'HOME.HERO.FOUNDERS_NAMES' | translate }}
+                </p>
+            </div>
+
+        </div>
+    </div>
+    <!-- Form -->
+    <section class="py-20 bg-transparent">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="bg-[var(--color-bg-main)] rounded-2xl shadow-md border border-gray-200 p-8">
+
+                <div class="text-center mb-8">
+
+                    <h2 class="text-2xl font-semibold text-[var(--color-text-primary)]">
+                        Free Consultation
+                    </h2>
+
+                    <p class="text-[var(--color-text-secondary)] text-sm">
+                        Fill out the form below to get started
+                    </p>
+
+                </div>
+
+                <form class="grid md:grid-cols-2 gap-5">
+
+                    <input type="text" placeholder="Your Name"
+                        class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]" />
+
+                    <input type="email" placeholder="Your Email"
+                        class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]" />
+
+                    <input type="tel" placeholder="Your Phone"
+                        class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]" />
+
+                    <select
+                        class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]">
+                        <option>Select a service</option>
+                        <option>IT & Sales Staffing</option>
+                        <option>Website Development</option>
+                        <option>IT Consulting</option>
+                        <option>Lead Generation & Marketing</option>
+                    </select>
+
+                </form>
+
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between mt-6 gap-4">
+
+                    <label class="flex items-center gap-2 text-sm text-[var(--color-accent)]">
+                        <input type="checkbox" class="rounded border-gray-300">
+                        Get a Free Prototype Website
+                    </label>
+
+                    <div class="flex items-center gap-6 text-sm text-[var(--color-text-secondary)]">
+
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-circle-check text-[var(--color-accent)]"></i>
+                            No credit card required
+                        </span>
+
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-[var(--color-accent)]"></i>
+                            24/7 Support
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <button
+                    class="w-full mt-6 bg-[var(--color-accent)] text-white py-3 rounded-xl font-semibold text-lg flex items-center justify-center gap-2 hover:opacity-90">
+                    Get Started
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mt-12">
+
+                <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl p-8 text-center shadow-sm">
+
+                    <i class="fa-solid fa-globe text-3xl text-[var(--color-accent)] mb-4"></i>
+
+                    <h3 class="text-xl font-semibold text-[var(--color-text-primary)]">500+</h3>
+
+                    <p class="text-[var(--color-text-secondary)] text-sm mt-2">
+                        Successful global placements & completed projects
+                    </p>
+
+                </div>
+
+                <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl p-8 text-center shadow-sm">
+
+                    <i class="fa-solid fa-users text-3xl text-[var(--color-accent)] mb-4"></i>
+
+                    <h3 class="text-xl font-semibold text-[var(--color-text-primary)]">Global Team</h3>
+
+                    <p class="text-[var(--color-text-secondary)] text-sm mt-2">
+                        Dedicated support on every continent
+                    </p>
+
+                </div>
+
+                <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl p-8 text-center shadow-sm">
+
+                    <i class="fa-solid fa-chart-simple text-3xl text-[var(--color-accent)] mb-4"></i>
+
+                    <h3 class="text-xl font-semibold text-[var(--color-text-primary)]">100%</h3>
+
+                    <p class="text-[var(--color-text-secondary)] text-sm mt-2">
+                        Performance transparency for every client
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+<!-- Testmonials -->
+<section class="py-24 bg-[var(--color-bg-section)]">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-14">
+            <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-3">
+                {{ 'HOME.TESTIMONIALS.BADGE' | translate }}
+            </p>
+            <h2 class="text-4xl font-bold text-[var(--color-text-primary)]">
+                {{ 'HOME.TESTIMONIALS.TITLE_1' | translate }}
+                <span class="text-[var(--color-accent)]">{{ 'HOME.TESTIMONIALS.TITLE_HIGHLIGHT' | translate }}</span>
+            </h2>
+            <p class="text-xl mt-6 text-[var(--color-text-primary)] font-medium">
+                {{ 'HOME.TESTIMONIALS.SUBTITLE' | translate }}
+            </p>
+        </div>
+        <div
+            class="flex flex-col md:flex-row items-center justify-between bg-[var(--color-bg-main)] border border-gray-200 rounded-xl p-6 mb-10">
+            <div class="flex flex-col gap-2">
+                <div class="text-xl font-semibold text-[var(--color-text-primary)]">
+                    {{ 'HOME.TESTIMONIALS.BOX_TITLE' | translate }}
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-lg font-semibold text-[var(--color-text-primary)]">
+                        5.0
+                    </span>
+                    <div class="text-yellow-400">
+                        ★★★★★
+                    </div>
+                    <span class="text-sm text-[var(--color-text-secondary)]">
+                        (3)
+                    </span>
+                </div>
+            </div>
+            <button
+                class="mt-4 md:mt-0 px-6 py-3 rounded-full bg-[var(--color-accent)] text-white font-semibold hover:opacity-90">
+                {{ 'HOME.TESTIMONIALS.REVIEW_BUTTON' | translate }}
+            </button>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+            <app-testmonial-card name="Aleksander Szczepaniak" avatar="A" avatarColor="bg-purple-600" date="16 days ago"
+                [rating]="5" description="Great experience working with DuoLeadPro..."
+                fullReview="Great experience working with DuoLeadPro. They configured my business addresses and handled email..."
+                modalId="review1" />
+
+
+            <app-testmonial-card name="Info Shape4her" avatar="I" avatarColor="bg-pink-600" date="26 days ago"
+                [rating]="5" description="De mannen van DuoLeadPro hebben mij inmiddels..."
+                fullReview="De mannen van DuoLeadPro hebben mij inmiddels twee verschillende websites geleverd..."
+                modalId="review2" />
+
+
+            <app-testmonial-card name="House Amoura" avatar="H" avatarColor="bg-indigo-600" date="27 days ago"
+                [rating]="5" description="We had some problems regarding our website..."
+                fullReview="We had some problems regarding our website, we reached out to DuoLeadPro..."
+                modalId="review3" />
+        </div>
+    </div>
+</section>
+<!-- Services -->
+<section class="py-24 bg-transparent">
+
+    <div class="max-w-7xl mx-auto px-6">
+        <!-- Heading -->
+        <div class="text-center mb-16">
+
+            <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-3">
+                {{ 'HOME.STYLES.BADGE' | translate }}
+            </p>
+
+            <h2 class="text-4xl font-bold text-[var(--color-text-primary)]">
+                {{ 'HOME.STYLES.TITLE_1' | translate }} <span class="text-[var(--color-accent)]">{{ 'HOME.STYLES.TITLE_HIGHLIGHT' | translate }}</span>
+            </h2>
+
+            <p class="mt-4 max-w-2xl mx-auto text-[var(--color-text-secondary)]">
+                {{ 'HOME.STYLES.DESCRIPTION' | translate }}
+            </p>
+
+        </div>
+        <!-- Carousel -->
+        <div id="website-carousel" class="relative w-full" data-carousel="slide">
+
+            <div class="relative overflow-hidden rounded-2xl min-h-[450px]">
+
+                <!-- SLIDE 1 -->
+                <div class="duration-700 ease-in-out" data-carousel-item="active">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- CARD -->
+                        <a routerLink="/designs" [fragment]="'plumbing'"
+                            class="group bg-[var(--color-bg-main)] border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+                            <div class="overflow-hidden">
+
+                                <img src="images/website-made/plumber-1.webp"
+                                    class="w-full transition-transform duration-500 group-hover:scale-110"
+                                    [alt]="'HOME.STYLES.CARDS.PLUMBING.ALT' | translate">
+
+                            </div>
+
+                            <div class="p-6">
+
+                                <h3 class="font-semibold text-[var(--color-text-primary)]">
+                                    {{ 'HOME.STYLES.CARDS.PLUMBING.TITLE' | translate }}
+                                </h3>
+
+                                <p class="text-sm mt-2 text-[var(--color-text-secondary)]">
+                                    {{ 'HOME.STYLES.CARDS.PLUMBING.DESC' | translate }}
+                                </p>
+
+                                <div
+                                    class="mt-4 text-[var(--color-accent)] text-sm font-medium flex items-center gap-2">
+                                    {{ 'HOME.STYLES.CARDS.VIEW' | translate }}
+                                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                                </div>
+
+                            </div>
+
+                        </a>
+                        <!-- CARD -->
+                        <a routerLink="/designs" [fragment]="'electric'"
+                            class="group bg-[var(--color-bg-main)] border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+                            <div class="overflow-hidden">
+
+                                <img src="images/website-made/electric-1.webp"
+                                    class="w-full transition-transform duration-500 group-hover:scale-110"
+                                    [alt]="'HOME.STYLES.CARDS.ELECTRIC.ALT' | translate">
+
+                            </div>
+
+                            <div class="p-6">
+
+                                <h3 class="font-semibold text-[var(--color-text-primary)]">
+                                    {{ 'HOME.STYLES.CARDS.ELECTRIC.TITLE' | translate }}
+                                </h3>
+
+                                <p class="text-sm mt-2 text-[var(--color-text-secondary)]">
+                                    {{ 'HOME.STYLES.CARDS.ELECTRIC.DESC' | translate }}
+                                </p>
+
+                                <div
+                                    class="mt-4 text-[var(--color-accent)] text-sm font-medium flex items-center gap-2">
+                                    {{ 'HOME.STYLES.CARDS.VIEW' | translate }}
+                                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                                </div>
+
+                            </div>
+
+                        </a>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- CARD -->
+                        <a routerLink="/designs" [fragment]="'painting'"
+                            class="group bg-[var(--color-bg-main)] border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+                            <div class="overflow-hidden">
+
+                                <img src="images/website-made/painter-1.webp"
+                                    class="w-full transition-transform duration-500 group-hover:scale-110"
+                                    [alt]="'HOME.STYLES.CARDS.PAINTING.ALT' | translate">
+
+                            </div>
+
+                            <div class="p-6">
+
+                                <h3 class="font-semibold text-[var(--color-text-primary)]">
+                                    {{ 'HOME.STYLES.CARDS.PAINTING.TITLE' | translate }}
+                                </h3>
+
+                                <p class="text-sm mt-2 text-[var(--color-text-secondary)]">
+                                    {{ 'HOME.STYLES.CARDS.PAINTING.DESC' | translate }}
+                                </p>
+
+                                <div
+                                    class="mt-4 text-[var(--color-accent)] text-sm font-medium flex items-center gap-2">
+                                    {{ 'HOME.STYLES.CARDS.VIEW' | translate }}
+                                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                                </div>
+
+                            </div>
+
+                        </a>
+                        <!-- Card -->
+                        <a routerLink="/designs" [fragment]="'handyman'"
+                            class="group bg-[var(--color-bg-main)] border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+                            <div class="overflow-hidden">
+
+                                <img src="images/website-made/handyman-1.webp"
+                                    class="w-full transition-transform duration-500 group-hover:scale-110"
+                                    [alt]="'HOME.STYLES.CARDS.HANDYMAN.ALT' | translate">
+
+                            </div>
+
+                            <div class="p-6">
+
+                                <h3 class="font-semibold text-[var(--color-text-primary)]">
+                                    {{ 'HOME.STYLES.CARDS.HANDYMAN.TITLE' | translate }}
+                                </h3>
+
+                                <p class="text-sm mt-2 text-[var(--color-text-secondary)]">
+                                    {{ 'HOME.STYLES.CARDS.HANDYMAN.DESC' | translate }}
+                                </p>
+
+                                <div
+                                    class="mt-4 text-[var(--color-accent)] text-sm font-medium flex items-center gap-2">
+                                    {{ 'HOME.STYLES.CARDS.VIEW' | translate }}
+                                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                                </div>
+
+                            </div>
+
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- PREVIOUS BUTTON -->
+            <button type="button" class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4"
+                data-carousel-prev>
+                <span class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow">
+                    <i class="fa-solid fa-chevron-left text-[var(--color-text-primary)]"></i>
+                </span>
+            </button>
+            <!-- NEXT BUTTON -->
+            <button type="button" class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4"
+                data-carousel-next>
+
+                <span class="w-10 h-10 flex items-center justify-center rounded-full bg-white shadow">
+                    <i class="fa-solid fa-chevron-right text-[var(--color-text-primary)]"></i>
+                </span>
+            </button>
+        </div>
+    </div>
+</section>
+<!-- Process -->
+<section class="py-24 bg-transparent relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+            <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-3">
+                {{ 'HOME.PROCESS.BADGE' | translate }}
+            </p>
+            <h2 class="text-4xl font-bold text-[var(--color-text-primary)]">
+                {{ 'HOME.PROCESS.TITLE_1' | translate }}
+                <span class="text-[var(--color-accent)]">{{ 'HOME.PROCESS.TITLE_HIGHLIGHT' | translate }}</span>
+            </h2>
+        </div>
+        <!-- Timeline -->
+        <div class="relative">
+            <!-- Horizontal Line -->
+            <div class="hidden md:block absolute top-10 left-0 right-0 h-[2px] bg-gray-200"></div>
+            <!-- Steps -->
+            <div class="grid md:grid-cols-3 gap-12 text-center relative">
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center">
+
+                    <div
+                        class="w-16 h-16 flex items-center justify-center rounded-full border-2 border-[var(--color-accent)] text-[var(--color-accent)] bg-[var(--color-bg-main)] mb-6">
+
+                        <i class="fa-solid fa-magnifying-glass text-xl"></i>
+
+                    </div>
+
+                    <span class="text-[var(--color-accent)] font-semibold mb-3">
+                        01
+                    </span>
+
+                    <h3 class="text-lg font-semibold text-[var(--color-text-primary)] mb-3">
+                        {{ 'HOME.PROCESS.STEPS.S1.TITLE' | translate }}
+                    </h3>
+
+                    <p class="text-sm text-[var(--color-text-secondary)] max-w-xs">
+                        {{ 'HOME.PROCESS.STEPS.S1.DESC' | translate }}
+                    </p>
+
+                </div>
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center">
+
+                    <div
+                        class="w-16 h-16 flex items-center justify-center rounded-full border-2 border-[var(--color-accent)] text-[var(--color-accent)] bg-[var(--color-bg-main)] mb-6">
+
+                        <i class="fa-solid fa-handshake text-xl"></i>
+
+                    </div>
+
+                    <span class="text-[var(--color-accent)] font-semibold mb-3">
+                        02
+                    </span>
+
+                    <h3 class="text-lg font-semibold text-[var(--color-text-primary)] mb-3">
+                        {{ 'HOME.PROCESS.STEPS.S2.TITLE' | translate }}
+                    </h3>
+
+                    <p class="text-sm text-[var(--color-text-secondary)] max-w-xs">
+                        {{ 'HOME.PROCESS.STEPS.S2.DESC' | translate }}
+                    </p>
+
+                </div>
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center">
+
+                    <div
+                        class="w-16 h-16 flex items-center justify-center rounded-full border-2 border-[var(--color-accent)] text-[var(--color-accent)] bg-[var(--color-bg-main)] mb-6">
+
+                        <i class="fa-solid fa-heart-pulse text-xl"></i>
+
+                    </div>
+
+                    <span class="text-[var(--color-accent)] font-semibold mb-3">
+                        03
+                    </span>
+
+                    <h3 class="text-lg font-semibold text-[var(--color-text-primary)] mb-3">
+                        {{ 'HOME.PROCESS.STEPS.S3.TITLE' | translate }}
+                    </h3>
+
+                    <p class="text-sm text-[var(--color-text-secondary)] max-w-xs">
+                        {{ 'HOME.PROCESS.STEPS.S3.DESC' | translate }}
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Case Studies -->
+<section class="py-24 bg-transparent relative overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Header -->
+        <div class="text-center mb-16">
+
+            <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-3">
+                {{ 'HOME.CASE_STUDIES.BADGE' | translate }}
+            </p>
+
+            <h2 class="text-4xl font-bold text-[var(--color-text-primary)]">
+                {{ 'HOME.CASE_STUDIES.TITLE_1' | translate }} <span class="text-[var(--color-accent)]">{{ 'HOME.CASE_STUDIES.TITLE_HIGHLIGHT' | translate }}</span>
+            </h2>
+
+        </div>
+
+
+        <!-- Cards -->
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <app-case-study-card icon="fa-solid fa-users" categoryKey="HOME.CASE_STUDIES.CARDS.C1.CATEGORY"
+                titleKey="HOME.CASE_STUDIES.CARDS.C1.TITLE" highlightKey="HOME.CASE_STUDIES.CARDS.C1.HIGHLIGHT"
+                descriptionKey="HOME.CASE_STUDIES.CARDS.C1.DESC" />
+
+
+            <app-case-study-card icon="fa-solid fa-globe" categoryKey="HOME.CASE_STUDIES.CARDS.C2.CATEGORY"
+                titleKey="HOME.CASE_STUDIES.CARDS.C2.TITLE" highlightKey="HOME.CASE_STUDIES.CARDS.C2.HIGHLIGHT"
+                descriptionKey="HOME.CASE_STUDIES.CARDS.C2.DESC" />
+
+
+            <app-case-study-card icon="fa-solid fa-arrow-trend-up" categoryKey="HOME.CASE_STUDIES.CARDS.C3.CATEGORY"
+                titleKey="HOME.CASE_STUDIES.CARDS.C3.TITLE" highlightKey="HOME.CASE_STUDIES.CARDS.C3.HIGHLIGHT"
+                descriptionKey="HOME.CASE_STUDIES.CARDS.C3.DESC" />
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Our Network -->
+<section class="py-24 bg-transparent relative overflow-hidden">
+
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-4">
+            {{ 'HOME.NETWORK.BADGE' | translate }}
+        </p>
+
+        <h2 class="text-4xl font-bold text-[var(--color-text-primary)]">
+            {{ 'HOME.NETWORK.TITLE_1' | translate }} <span class="text-[var(--color-accent)]">{{ 'HOME.NETWORK.TITLE_HIGHLIGHT' | translate }}</span>
+        </h2>
+
+        <p class="mt-4 text-[var(--color-text-secondary)] max-w-2xl mx-auto">
+            {{ 'HOME.NETWORK.DESC' | translate }}
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-4 mt-12">
+            @for (country of regions; track $index) {
+            <app-country-pill [label]="country" />
+            }
+        </div>
+
+    </div>
+
+</section>
+<!-- FAQ -->
+<section class="py-24 bg-transparent">
+    <div class="max-w-4xl mx-auto px-6">
+        <!-- Heading -->
+        <div class="text-center mb-14">
+            <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-3">
+                {{ 'HOME.FAQ.BADGE' | translate }}
+            </p>
+            <h2 class="text-4xl font-bold text-[var(--color-text-primary)]">
+                {{ 'HOME.FAQ.TITLE_1' | translate }} <span class="text-[var(--color-accent)]">{{ 'HOME.FAQ.TITLE_HIGHLIGHT' | translate }}</span>
+            </h2>
+        </div>
+        <!-- Accordion -->
+        <div id="faq-accordion" data-accordion="collapse" class="space-y-4">
+            <!-- Item 1 -->
+            <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl">
+                <h2 id="faq-heading-1">
+                    <button type="button"
+                        class="flex items-center justify-between w-full p-6 font-semibold text-left text-[var(--color-text-primary)] hover:text-[var(--color-accent)]"
+                        data-accordion-target="#faq-body-1" aria-expanded="false" aria-controls="faq-body-1">
+                        {{ 'HOME.FAQ.Q1.Q' | translate }}
+                        <i class="fa-solid fa-chevron-down text-sm"></i>
+                    </button>
+                </h2>
+                <div id="faq-body-1" class="hidden" aria-labelledby="faq-heading-1">
+                    <div class="p-6 pt-0 text-[var(--color-text-secondary)] text-sm leading-relaxed">
+                        {{ 'HOME.FAQ.Q1.A' | translate }}
+                    </div>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl">
+
+                <h2 id="faq-heading-2">
+
+                    <button type="button"
+                        class="flex items-center justify-between w-full p-6 font-semibold text-left text-[var(--color-text-primary)] hover:text-[var(--color-accent)]"
+                        data-accordion-target="#faq-body-2" aria-expanded="false" aria-controls="faq-body-2">
+
+                        {{ 'HOME.FAQ.Q2.Q' | translate }}
+
+                        <i class="fa-solid fa-chevron-down text-sm"></i>
+
+                    </button>
+
+                </h2>
+
+                <div id="faq-body-2" class="hidden" aria-labelledby="faq-heading-2">
+
+                    <div class="p-6 pt-0 text-[var(--color-text-secondary)] text-sm leading-relaxed">
+
+                        {{ 'HOME.FAQ.Q2.A' | translate }}
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- Item 3 -->
+            <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl">
+
+                <h2 id="faq-heading-3">
+
+                    <button type="button"
+                        class="flex items-center justify-between w-full p-6 font-semibold text-left text-[var(--color-text-primary)] hover:text-[var(--color-accent)]"
+                        data-accordion-target="#faq-body-3" aria-expanded="false" aria-controls="faq-body-3">
+
+                        {{ 'HOME.FAQ.Q3.Q' | translate }}
+
+                        <i class="fa-solid fa-chevron-down text-sm"></i>
+
+                    </button>
+
+                </h2>
+
+                <div id="faq-body-3" class="hidden" aria-labelledby="faq-heading-3">
+
+                    <div class="p-6 pt-0 text-[var(--color-text-secondary)] text-sm leading-relaxed">
+
+                        {{ 'HOME.FAQ.Q3.A' | translate }}
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- Item 4 -->
+            <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl">
+
+                <h2 id="faq-heading-4">
+
+                    <button type="button"
+                        class="flex items-center justify-between w-full p-6 font-semibold text-left text-[var(--color-text-primary)] hover:text-[var(--color-accent)]"
+                        data-accordion-target="#faq-body-4" aria-expanded="false" aria-controls="faq-body-4">
+
+                        {{ 'HOME.FAQ.Q4.Q' | translate }}
+
+                        <i class="fa-solid fa-chevron-down text-sm"></i>
+
+                    </button>
+
+                </h2>
+
+                <div id="faq-body-4" class="hidden" aria-labelledby="faq-heading-4">
+
+                    <div class="p-6 pt-0 text-[var(--color-text-secondary)] text-sm leading-relaxed">
+
+                        {{ 'HOME.FAQ.Q4.A' | translate }}
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- Item 5 -->
+            <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-xl">
+
+                <h2 id="faq-heading-5">
+
+                    <button type="button"
+                        class="flex items-center justify-between w-full p-6 font-semibold text-left text-[var(--color-text-primary)] hover:text-[var(--color-accent)]"
+                        data-accordion-target="#faq-body-5" aria-expanded="false" aria-controls="faq-body-5">
+
+                        {{ 'HOME.FAQ.Q5.Q' | translate }}
+
+                        <i class="fa-solid fa-chevron-down text-sm"></i>
+
+                    </button>
+
+                </h2>
+
+                <div id="faq-body-5" class="hidden" aria-labelledby="faq-heading-5">
+
+                    <div class="p-6 pt-0 text-[var(--color-text-secondary)] text-sm leading-relaxed">
+
+                        {{ 'HOME.FAQ.Q5.A' | translate }}
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>

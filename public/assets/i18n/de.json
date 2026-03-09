@@ -1,0 +1,288 @@
+{
+  "NAV": {
+    "HOME": "Startseite",
+    "ABOUT": "Über uns",
+    "SERVICES": "Leistungen",
+    "DESIGNS": "Unsere Webdesigns",
+    "CONTACT": "Kontakt",
+    "THEME": "Design",
+    "CALL_NOW": "Jetzt anrufen",
+    "LANGUAGE": "Sprache"
+  },
+  "HOME": {
+    "HERO": {
+      "BADGE": "AMSTERDAM — WELTWEIT",
+      "TITLE_1": "Verbinden Sie Ihr",
+      "TITLE_2": "Unternehmen mit",
+      "TITLE_HIGHLIGHT": "globalen Talenten",
+      "DESCRIPTION": "DuoLeadPro B.V. ist Ihr strategischer Partner für internationale Leadgenerierung, Staffing und digitale Lösungen. Wir bauen Brücken zwischen Talenten und Chancen – weltweit.",
+      "CTA_PROPOSAL": "Angebot anfragen →",
+      "CTA_SERVICES": "Unsere Leistungen",
+      "FOUNDERS_LABEL": "Gründer",
+      "FOUNDERS_NAMES": "Abood Mobarak & Léon Rossingh"
+    },
+    "TESTIMONIALS": {
+      "BADGE": "GOOGLE REVIEWS",
+      "TITLE_1": "Was unsere",
+      "TITLE_HIGHLIGHT": "Kunden sagen",
+      "SUBTITLE": "Was unsere Kunden sagen",
+      "BOX_TITLE": "Google Reviews",
+      "REVIEW_BUTTON": "Bewerten Sie uns auf Google"
+    },
+    "STYLES": {
+      "BADGE": "WEBSITE-STILE",
+      "TITLE_1": "Wählen Sie Ihren",
+      "TITLE_HIGHLIGHT": "Lieblingsstil",
+      "DESCRIPTION": "Entdecken Sie unsere Prototyp-Websites für verschiedene Branchen. Jedes Design ist vollständig an Ihre Marke und Bedürfnisse anpassbar.",
+      "CARDS": {
+        "VIEW": "Prototyp ansehen",
+        "PLUMBING": {
+          "ALT": "Sanitär-Website",
+          "TITLE": "Beispiel — Sanitärbetrieb",
+          "DESC": "Dunkles Design mit orangefarbenen Akzenten, WhatsApp-Integration und Google Maps."
+        },
+        "ELECTRIC": {
+          "ALT": "Elektriker-Website",
+          "TITLE": "Beispiel — Elektrounternehmen",
+          "DESC": "Elegantes Design mit goldenen Akzenten und sechs Spezialisierungen."
+        },
+        "PAINTING": {
+          "ALT": "Maler-Website",
+          "TITLE": "Beispiel — Malerbetrieb",
+          "DESC": "Warmes Design in Creme- und Goldtönen mit Vorher-Nachher-Galerie."
+        },
+        "HANDYMAN": {
+          "ALT": "Handwerker-Website",
+          "TITLE": "Beispiel — Handwerkerbetrieb",
+          "DESC": "Markantes Industrial-Design mit Projektportfolio."
+        }
+      }
+    },
+    "PROCESS": {
+      "BADGE": "UNSER PROZESS",
+      "TITLE_1": "Der DuoLeadPro",
+      "TITLE_HIGHLIGHT": "Integrationsprozess",
+      "STEPS": {
+        "S1": {
+          "TITLE": "Globale Suche & Prüfung",
+          "DESC": "Wir durchsuchen internationale Talentpools und führen gründliche Screenings durch, um das perfekte Match zu finden."
+        },
+        "S2": {
+          "TITLE": "Nahtlose Integration & Onboarding",
+          "DESC": "Ein reibungsloser Onboarding-Prozess, der Talente nahtlos in Ihr Team und Ihre Unternehmenskultur integriert."
+        },
+        "S3": {
+          "TITLE": "Performance-Monitoring & Support",
+          "DESC": "Kontinuierliches Monitoring, Feedback und Support für maximale Performance."
+        }
+      }
+    },
+    "CASE_STUDIES": {
+      "BADGE": "CASE STUDIES",
+      "TITLE_1": "Bewährte",
+      "TITLE_HIGHLIGHT": "Ergebnisse",
+      "CARDS": {
+        "C1": {
+          "CATEGORY": "STAFFING",
+          "TITLE": "Global IT Staffing",
+          "HIGHLIGHT": "20+ IT-Fachkräfte besetzt",
+          "DESC": "Wir haben mehr als 20 qualifizierte IT-Fachkräfte bei Unternehmen weltweit platziert — von Frontend-Entwicklern in Europa bis zu Full-Stack-Engineers im Nahen Osten."
+        },
+        "C2": {
+          "CATEGORY": "WEB DEVELOPMENT",
+          "TITLE": "Websites für Serviceunternehmen",
+          "HIGHLIGHT": "Conversion-starke Websites",
+          "DESC": "Wir bauen professionelle Websites für Serviceunternehmen wie Sanitärbetriebe, Maler und Gärtner — mit WhatsApp-Integration und Google Reviews."
+        },
+        "C3": {
+          "CATEGORY": "MARKETING",
+          "TITLE": "Google Ads Kampagnen",
+          "HIGHLIGHT": "Mehr Kunden durch Online-Anzeigen",
+          "DESC": "Wir helfen Serviceunternehmen beim Aufsetzen von Google Ads Kampagnen, damit sie sofort sichtbar sind, wenn Kunden nach ihren Leistungen suchen."
+        }
+      }
+    },
+    "NETWORK": {
+      "BADGE": "REICHWEITE",
+      "TITLE_1": "Weltweites",
+      "TITLE_HIGHLIGHT": "Kundennetzwerk",
+      "DESC": "Von Amsterdam aus betreuen wir Kunden und platzieren Talente auf der ganzen Welt."
+    },
+    "FAQ": {
+      "BADGE": "FAQ",
+      "TITLE_1": "Häufig gestellte",
+      "TITLE_HIGHLIGHT": "Fragen",
+      "Q1": {
+        "Q": "In welchen Ländern kann DuoLeadPro Talente platzieren?",
+        "A": "Wir platzieren IT-Fachkräfte und Spezialisten weltweit, mit starken Netzwerken in Europa, dem Nahen Osten, Nordamerika und Asien."
+      },
+      "Q2": {
+        "Q": "Wie schnell kann eine Platzierung umgesetzt werden?",
+        "A": "Je nach Komplexität können wir innerhalb von 2 bis 6 Wochen qualifizierte Kandidaten präsentieren. Für dringende Positionen bieten wir einen beschleunigten Prozess."
+      },
+      "Q3": {
+        "Q": "Welche Garantie bieten Sie bei Platzierungen?",
+        "A": "Wir bieten eine Ersatzgarantie, falls der platzierte Kandidat innerhalb der vereinbarten Probezeit nicht den Erwartungen entspricht."
+      },
+      "Q4": {
+        "Q": "Können Sie auch Websites und Marketing übernehmen?",
+        "A": "Ja. Wir gestalten professionelle Websites und führen gezielte Marketingkampagnen wie Google Ads durch, um Serviceunternehmen zu wachsen."
+      },
+      "Q5": {
+        "Q": "Wie hoch sind die Kosten für Ihre Leistungen?",
+        "A": "Die Kosten hängen von der Leistung und dem Projektumfang ab. Wir bieten transparente Preise, abgestimmt auf Ihre Hiring- oder digitalen Wachstumsziele."
+      }
+    }
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© 2026 DuoLeadPro B.V. — Amsterdam. Alle Rechte vorbehalten."
+  },
+  "SERVICES": {
+    "HEADER": {
+      "LABEL": "Leistungen",
+      "TITLE_1": "High-Performance",
+      "TITLE_HIGHLIGHT": "Lösungen"
+    },
+    "CARD": {
+      "MORE_INFO": "Mehr Infos",
+      "SHOW_LESS": "Weniger anzeigen"
+    },
+    "LIST": {
+      "IT_STAFFING": {
+        "TITLE": "Globales IT- & Sales-Staffing",
+        "DESC": "Wir finden, prüfen und besetzen Top-IT- und Sales-Talente für Ihre Organisation weltweit.",
+        "DETAILS": {
+          "SCREENING": "Kandidaten-Screening",
+          "SOURCING": "Internationales Talent Sourcing",
+          "PLACEMENTS": "Remote- und Onsite-Besetzungen"
+        }
+      },
+      "WEB_DEV": {
+        "TITLE": "Webentwicklung mit hoher Conversion",
+        "DESC": "High-Performance-Websites für Serviceunternehmen, die Besucher in Kunden verwandeln.",
+        "DETAILS": {
+          "WHATSAPP": "WhatsApp-Integration",
+          "FORMS": "Lead-Kontaktformulare",
+          "REVIEWS": "Google-Reviews-Integration",
+          "RESPONSIVE": "Responsives Design",
+          "SEO": "SEO-optimiert"
+        }
+      },
+      "IT_CONSULTING": {
+        "TITLE": "IT-Consulting & skalierbare Lösungen",
+        "DESC": "Strategische Beratung und Umsetzung skalierbarer Technologielösungen.",
+        "DETAILS": {
+          "CLOUD": "Cloud-Infrastruktur",
+          "ARCH": "Architektur-Consulting",
+          "AUTOMATION": "Automatisierungs-Workflows"
+        }
+      },
+      "MARKETING": {
+        "TITLE": "Gezielte Leadgenerierung & Marketing",
+        "DESC": "Wir helfen Serviceunternehmen, über Google Ads und smartes Marketing mehr Kunden zu gewinnen.",
+        "DETAILS": {
+          "GADS": "Google-Ads-Kampagnen",
+          "META": "Meta-Ads-Kampagnen",
+          "FUNNELS": "Lead-Funnels",
+          "CRO": "Conversion-Optimierung"
+        }
+      }
+    }
+  },
+  "TESTIMONIALS": {
+    "READ_MORE": "Mehr lesen"
+  },
+  "ABOUT": {
+    "HEADER": {
+      "BADGE": "ÜBER UNS",
+      "TITLE_1": "Zwei Visionen, eine Mission:",
+      "TITLE_HIGHLIGHT": "globales Wachstum",
+      "DESCRIPTION": "DuoLeadPro B.V. entstand aus der Überzeugung, dass die besten Ergebnisse entstehen, wenn internationales Talent nahtlos mit ambitionierten Organisationen zusammenkommt. Von Amsterdam aus schlagen wir Brücken zwischen Kontinenten, Kulturen und Kompetenzen."
+    },
+    "FOUNDERS": {
+      "LINKEDIN": "LinkedIn",
+      "LEON": {
+        "ROLE": "Founder",
+        "DESCRIPTION": "Mit einem scharfen Blick für Talente und internationale Märkte leitet Léon die operative Strategie von DuoLeadPro. Seine Vision: Jede Organisation verdient Zugang zu den besten globalen Talenten."
+      },
+      "ABOOD": {
+        "ROLE": "Co-Founder",
+        "DESCRIPTION": "Abood verbindet technologische Expertise mit tiefem Wissen im digitalen Marketing. Er ist die treibende Kraft hinter den innovativen Lösungen, die DuoLeadPro auszeichnen."
+      }
+    }
+  },
+  "DESIGNS": {
+    "HEADER": {
+      "BADGE": "UNSERE ARBEIT",
+      "TITLE_1": "Prototypen gebaut",
+      "TITLE_HIGHLIGHT": "von uns",
+      "DESCRIPTION": "Entdecken Sie unsere vielseitigen Designstile. Alle Websites bieten integrierte WhatsApp-Integration, professionelle Kontaktformulare und Live-Karten für ein vollständiges Nutzererlebnis."
+    },
+    "NOTE": {
+      "TITLE": "Hinweis zur Personalisierung:",
+      "DESCRIPTION": "Je mehr Fotos wir von Ihnen erhalten, desto individueller und einzigartiger können wir Ihre Website gestalten. Bitte beachten Sie, dass die unten gezeigten Beispiele KI-generierte Bilder zu Demonstrationszwecken verwenden. Für Kunden ersetzen wir diese durch echte, hochwertige Fotos von Ihnen, Ihrem Team, Ihrem Unternehmen und Ihren Projekten."
+    },
+    "PROTOTYPES": {
+      "PLUMBING": {
+        "TITLE": "Beispiel — Sanitärbetrieb",
+        "DESC": "Eine vollständige Website für einen Sanitärbetrieb in Amsterdam. Mit professionellem Dark-Theme, orangefarbenen Akzenten, WhatsApp-Integration, klarer Leistungsseite, Google Maps, Projektportfolio mit Slideshow und Kontaktformular. Voll responsive und mobil optimiert."
+      },
+      "ELECTRIC": {
+        "TITLE": "Beispiel — Elektrounternehmen",
+        "DESC": "Eine professionelle Website für ein Elektrounternehmen. Mit elegantem dunklem Design, goldenen Akzenten, Story-Bereich, umfangreicher Leistungsseite mit sechs Spezialisierungen, Schritt-für-Schritt-Prozess, Projektgalerie, FAQ und Kontaktformular. Voll responsive und mobil optimiert."
+      },
+      "PAINTING": {
+        "TITLE": "Beispiel — Malerbetrieb",
+        "DESC": "Eine elegante Website für einen Malerbetrieb mit warmem Design in Creme- und Goldtönen. Mit Hero inklusive Mobile-Preview, sechs Leistungen, Vorher-Nachher-Galerie, Einsatzgebiet, Unternehmensstory, FAQ und Kontakt-/Angebotsformular. Voll responsive und mobil optimiert."
+      },
+      "HANDYMAN": {
+        "TITLE": "Beispiel — Handwerkerbetrieb",
+        "DESC": "Eine starke Website für einen Allround-Handwerker mit modernem Dark-Design und orangefarbenen Akzenten. Mit Hero inklusive Mobile-Preview, sechs Leistungen, Projektgalerie, Unternehmensstory mit Kennzahlen, Einsatzgebiet, FAQ und Kontaktformular. Voll responsive und mobil optimiert."
+      },
+      "ROOFING": {
+        "TITLE": "Beispiel — Dachdeckerbetrieb",
+        "DESC": "Eine professionelle Website für einen Dachdecker mit schlankem Dark-Design und orangefarbenen Akzenten. Mit Hero inklusive Mobile-Preview, Leistungen wie Bitumen, Dachziegel und Dämmung, Schritt-für-Schritt-Prozess, Portfolio, FAQ und Kontakt-/Angebotsformular. Voll responsive und mobil optimiert."
+      }
+    }
+  },
+  "CONTACT": {
+    "HEADER": {
+      "BADGE": "KONTAKT",
+      "TITLE_1": "Angebot",
+      "TITLE_HIGHLIGHT": "anfragen",
+      "DESCRIPTION": "Haben Sie eine Frage oder möchten Sie mehr Informationen zu unseren Leistungen? Kontaktieren Sie uns gerne. Sie können auch eine Datei als Anhang hochladen."
+    },
+    "INFO": {
+      "ADDRESS": "Prins Hendrikkade 21e, 1012 TL Amsterdam, Niederlande"
+    },
+    "FORM": {
+      "NAME": "Ihr Name",
+      "EMAIL": "Ihre E-Mail",
+      "PHONE": "Ihre Telefonnummer",
+      "COMPANY": "Unternehmen",
+      "MESSAGE": "Erzählen Sie uns von Ihrer Frage oder Ihrem Projekt ...",
+      "UPLOAD": "Datei hochladen (optional)",
+      "SEND": "Senden",
+      "SERVICE": {
+        "PLACEHOLDER": "Leistung auswählen",
+        "WEB_DEV": "Webentwicklung",
+        "LEAD_GEN": "Leadgenerierung",
+        "IT_STAFFING": "IT Staffing",
+        "CONSULTING": "Consulting"
+      }
+    }
+  },
+  "NOT_FOUND": {
+    "TITLE": "Seite nicht gefunden",
+    "DESCRIPTION": "Die von Ihnen gesuchte Seite existiert nicht oder wurde verschoben. Bitte prüfen Sie die URL oder kehren Sie zur Startseite zurück.",
+    "BACK_HOME": "Zur Startseite",
+    "CONTACT": "Kontakt"
+  },
+  "LANG": {
+    "EN": "Englisch",
+    "NL": "Niederländisch",
+    "DE": "Deutsch",
+    "AR": "Arabisch"
+  }
+}
+

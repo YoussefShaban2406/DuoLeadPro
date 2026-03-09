@@ -1,59 +1,166 @@
-# Leadpro
+# 🌍 DuoLeadPro Website
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.14.
+A modern **Angular-based corporate website** built for **DuoLeadPro B.V.**, designed to showcase services, global staffing solutions, and web design prototypes.
 
-## Development server
+The project focuses on **performance, scalability, and reusable UI architecture** using **Angular + TailwindCSS + Flowbite**.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+# 🚀 Features
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### 🎨 Dynamic Theme System
+- Multiple color themes
+- Theme switcher in the navbar
+- CSS variables powered design system
+- Instant UI update without reload
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 🌐 Multi-Language Support
+- Built using **Angular internationalization**
+- Dynamic language switching
+- Structured translation files
+- Easily extendable to more languages
 
-```bash
-ng generate component component-name
-```
+Example supported languages:
+- 🇬🇧 English
+- 🇳🇱 Dutch
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+### 🧩 Reusable Component Architecture
+The UI is built using reusable Angular components:
 
-## Building
+| Component | Purpose |
+|--------|--------|
+| `navbar` | Navigation and theme/language controls |
+| `service-card` | Service presentation cards |
+| `founder-card` | Founder profile cards |
+| `testimonial-card` | Customer review display |
+| `designs-card` | Website prototype showcase |
+| `client-network` | Global presence section |
 
-To build the project run:
+This architecture makes the project **scalable and maintainable**.
 
-```bash
-ng build
-```
+---
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### 🎞 Interactive Carousel
+The website includes a **prototype design carousel** built with **Flowbite**.
 
-## Running unit tests
+Features:
+- Smooth slide transitions
+- Clickable design previews
+- Hover animations
+- Responsive layout
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+---
 
-```bash
-ng test
-```
+### 📱 Fully Responsive
+Designed with **TailwindCSS** to ensure responsiveness across:
 
-## Running end-to-end tests
+- Desktop
+- Tablet
+- Mobile
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
+### 📌 Landing Page Sections
+The website includes several sections:
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- Hero Section
+- Free Consultation Form
+- Services Overview
+- Testimonials
+- Website Prototypes
+- Founder Profiles
+- Client Network
+- FAQ Accordion
+- Contact & Map
+- Footer
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+# 🛠 Tech Stack
+
+### Frontend
+- **Angular**
+- **TypeScript**
+- **TailwindCSS**
+- **Flowbite**
+
+### UI Enhancements
+- FontAwesome icons
+- CSS variables theme system
+- Responsive grid layouts
+- Smooth scrolling navigation
+
+### Internationalization
+- ngx-translate
+- JSON translation files
+
+---
+
+# 📂 Project Structure
+src
+│
+├── core
+│ ├── layouts
+│ │ ├── home
+│ │ ├── about
+│ │ └── services
+│
+├── shared
+│ ├── components
+│ │ ├── navbar
+│ │ ├── service-card
+│ │ ├── founder-card
+│ │ ├── testimonial-card
+│ │ └── designs-card
+│
+├── assets
+│ ├── images
+│ └── i18n
+│ ├── en.json
+│ └── nl.json
+
+---
+
+# 🎨 Theme System
+
+The project includes a **CSS variable theme system**.
+
+Example:
+
+```css
+:root {
+  --color-main: #14181f;
+  --color-secondary: #e8ecf3;
+  --color-accent: #0d6cf2;
+}
+
+---
+
+#⚡ Performance & UX
+
+The website focuses on:
+
+- fast loading
+
+- smooth UI animations
+
+- responsive layout
+
+- reusable components
+
+- scalable architecture
+🧑‍💻 Author
+
+# Developed by Youssef Shaban
+
+Front-End Developer specializing in:
+
+Angular
+
+TypeScript
+
+Modern UI architecture

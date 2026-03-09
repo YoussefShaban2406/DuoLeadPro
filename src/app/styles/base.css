@@ -1,0 +1,14 @@
+@utility container {
+    @apply mx-auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    background: url('/images/Hero-Section-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh; 
+    font-family: "Space-Grotesk", sans-serif;
+}

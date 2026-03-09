@@ -1,0 +1,28 @@
+<section class="py-24 bg-transparent">
+    <!-- Heading -->
+    <div class="max-w-4xl mx-auto px-6">
+
+        <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-4">
+            {{ 'SERVICES.HEADER.LABEL' | translate }}
+        </p>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-[var(--color-text-primary)] leading-tight mb-6">
+            {{ 'SERVICES.HEADER.TITLE_1' | translate }}
+            <span class="text-[var(--color-accent)]">
+                {{ 'SERVICES.HEADER.TITLE_HIGHLIGHT' | translate }}
+            </span>
+        </h2>
+    </div>
+    <div class="container">
+        <div class=" grid sm:grid-cols-2 gap-6 items-stretch">
+
+            @for (service of services; track service.titleKey) {
+
+            <app-card-service [icon]="service.icon" [titleKey]="service.titleKey" [descriptionKey]="service.descriptionKey"
+                [details]="service.details" />
+
+            }
+
+        </div>
+    </div>
+</section>

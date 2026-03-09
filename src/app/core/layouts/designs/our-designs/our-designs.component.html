@@ -1,0 +1,52 @@
+<section class="py-24 bg-transparent">
+
+    <div class="max-w-5xl mx-auto px-6">
+
+        <!-- Label -->
+        <p class="text-sm font-semibold tracking-widest text-[var(--color-accent)] mb-4">
+            {{ 'DESIGNS.HEADER.BADGE' | translate }}
+        </p>
+
+        <!-- Title -->
+        <h2 class="text-4xl sm:text-5xl font-bold text-[var(--color-text-primary)] leading-tight mb-6">
+            {{ 'DESIGNS.HEADER.TITLE_1' | translate }}
+            <span class="text-[var(--color-accent)]">{{ 'DESIGNS.HEADER.TITLE_HIGHLIGHT' | translate }}</span>
+        </h2>
+
+        <!-- Description -->
+        <p class="text-lg text-[var(--color-text-secondary)] leading-relaxed max-w-3xl mb-10">
+            {{ 'DESIGNS.HEADER.DESCRIPTION' | translate }}
+        </p>
+
+        <!-- Note Box -->
+        <div class="bg-[var(--color-bg-main)] border border-gray-200 rounded-2xl p-6 md:p-8">
+
+            <h4 class="font-semibold text-[var(--color-text-primary)] mb-3">
+                {{ 'DESIGNS.NOTE.TITLE' | translate }}
+            </h4>
+
+            <p class="text-sm text-[var(--color-text-secondary)] leading-relaxed">
+                {{ 'DESIGNS.NOTE.DESCRIPTION' | translate }}
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Our Desings  -->
+    <div class="mt-48 max-w-7xl mx-auto px-6 md:px-12">
+
+        <div class="grid gap-12 lg:grid-cols-2">
+
+            @for (prototype of ourDesigns; track prototype.id) {
+
+            <app-designs-card [id]="prototype.id" [titleKey]="prototype.titleKey" [image]="prototype.image"
+                [descriptionKey]="prototype.descriptionKey" />
+
+            }
+
+        </div>
+
+    </div>
+
+</section>

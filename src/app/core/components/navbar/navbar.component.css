@@ -1,0 +1,12 @@
+.theme-circle{
+  width:28px;
+  height:28px;
+  border-radius:9999px;
+  border:2px solid white;
+  cursor:pointer;
+  transition:transform .15s ease;
+}
+
+.theme-circle:hover{
+  transform:scale(1.1);
+}
